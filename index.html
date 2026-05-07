@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dashboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+        <a class="navbar-brand" href="#">MyDashboard</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+    </div>
+    </div>
+    </nav>
+
+<!-- MAIN CONTENT -->
+    <div class="container mt-5">
+    <div class="row justify-content-center">
+    <div class="col-md-8">
+<!-- BOOTSTRAP CARD -->
+    <div class="card dashboard-card">
+    <div class="card-body text-center">
+    <h5 class="card-title">Welcome to My Dashboard</h5>
+    <p class="card-text">This is a responsive Bootstrap page with custom colors and validation.</p>
+<!-- BUTTON TO OPEN MODAL -->
+    <button type="button" class="btn btn-custom mt-3" data-bs-toggle="modal" data-bs-target="#contactModal">
+Open Contact Form
+    </button>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+
+<!-- MODAL -->
+   <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+   <div class="modal-dialog modal-lg">
+   <div class="modal-content">
+   <div class="modal-header">
+   <h5 class="modal-title" id="contactModalLabel">Contact Us</h5>
+   <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+   </div>
+   <div class="modal-body">
+ <!-- FORM WITH VALIDATION -->
+    <form class="needs-validation" novalidate>
+    <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" id="name" required>
+    <div class="invalid-feedback">Please enter your name.</div>
+    </div>
+    <div class="mb-3">
+    <label for="email" class="form-label">Email</label>
+    <input type="email" class="form-control" id="email" required>
+    <div class="invalid-feedback">Please enter a valid email address.</div>
+    </div>
+
+    <div class="mb-3"><label for="message" class="form-label">Message</label>
+    <textarea class="form-control" id="message" rows="4" minlength="20" required></textarea>
+    <div class="invalid-feedback">Message must be at least 20 characters long.</div>
+    </div>
+
+    <div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+    <button type="submit" class="btn btn-custom">Submit Form</button>
+    </div>
+    </form>
+    </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer mt-auto py-3">
+        <div class="container text-center">
+        <span>Submitted by: Vale Rose Macada</span>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

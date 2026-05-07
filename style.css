@@ -1,0 +1,67 @@
+/* COLOR PALETTE */
+:root {
+    --color-1: #F8B195;
+    --color-2: #F67280;
+    --color-3: #C06C84;
+    --color-4: #6C5B7B;
+    --color-5: #355C7D;
+}
+
+/* NAVBAR STYLE */
+.navbar {
+    background-color: var(--color-5) !important;
+}
+
+/* CARD STYLE */
+.dashboard-card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--color-2);
+    background-color: #fff;
+}
+
+/* CUSTOM BUTTON STYLE */
+.btn-custom {
+    background-color: var(--color-3);
+    border-color: var(--color-3);
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: var(--color-4);
+    border-color: var(--color-4);
+    color: white;
+}
+
+/* MODAL HEADER */
+.modal-header {
+    background-color: var(--color-1);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+/* VALIDATION STYLES */
+.form-control:focus {
+    border-color: var(--color-2);
+    box-shadow: 0 0 0 0.25rem rgba(246, 114, 128, 0.25);
+}
+
+.was-validated .form-control:valid {
+    border-color: var(--color-1);
+}
+
+.was-validated .form-control:invalid {
+    border-color: var(--color-2);
+}
+
+/* FOOTER STYLE */
+.footer {
+    background-color: var(--color-5);
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
